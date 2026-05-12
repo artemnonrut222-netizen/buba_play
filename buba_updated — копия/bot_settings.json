@@ -1,0 +1,22 @@
+{
+  "extra_admins": [],
+  "menu_photo_id": "AgACAgEAAxkBAAIFtmn_JH0W9BsXAupJyUvhuWYaLdq6AAJWDGsb3ngBRDnmu0cYcLr2AQADAgADeQADOwQ",
+  "log_chat_id": -5215279709,
+  "stars_rate": 125,
+  "crypto_rate": 7500,
+  "deposit_chat_id": -5168205802,
+  "ref_tasks_required": 5,
+  "banner_photo_id": "AgACAgEAAxkBAAIFtmn_JH0W9BsXAupJyUvhuWYaLdq6AAJWDGsb3ngBRDnmu0cYcLr2AQADAgADeQADOwQ",
+  "ref_bonus_regular": 500,
+  "ref_bonus_premium": 1000,
+  "bonus_amount": 200,
+  "wd_stars_min": 5000,
+  "wd_prgram_min": 5000,
+  "wd_usdt_min": 5000,
+  "wd_stars_rate": 165,
+  "wd_prgram_rate": 12,
+  "wd_usdt_rate": 10000,
+  "min_withdraw": 5000,
+  "withdraw_chat_id": -5259268836,
+  "task_reward": 150
+}
